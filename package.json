@@ -1,5 +1,5 @@
 {
-  "name": "xcodebuildmcp",
+  "name": "@iflow-mcp/cameroncooke_xcodebuildmcp",
   "version": "1.15.1",
   "mcpName": "com.xcodebuildmcp/XcodeBuildMCP",
   "iOSTemplateVersion": "v1.0.8",
@@ -11,8 +11,8 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "xcodebuildmcp": "build/index.js",
-    "xcodebuildmcp-doctor": "build/doctor-cli.js"
+    "iflow-mcp-cameroncooke-xcodebuildmcp": "build/index.js",
+    "iflow-mcp-cameroncooke-xcodebuildmcp-doctor": "build/doctor-cli.js"
   },
   "scripts": {
     "build": "npm run build:tsup && npx smithery build",
